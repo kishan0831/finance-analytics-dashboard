@@ -22,10 +22,8 @@ The visuals provide insights into:
 - Customer segmentation patterns  
 - Credit Score distribution & impact  
 
-Dashboard visuals are included in this repository for reference.  
-(See dashboard screenshots attached in the PDF extract)  
-Images referenced from user-provided PDF:  
-*Loan Amount & Credit Score KPIs, Marketing Channel charts, Product Type bar charts, Google Trends time series, scatterplots, tree maps* :contentReference[oaicite:2]{index=2} :contentReference[oaicite:3]{index=3}
+Dashboard visuals are included in this repository as PDFs:  
+*Loan Amount & Credit Score KPIs, Marketing Channel charts, Product Type bar charts, Google Trends time series, scatterplots, tree maps*
 
 ---
 
@@ -44,8 +42,9 @@ Images referenced from user-provided PDF:
 
 | File | Description |
 |------|-------------|
-| `Finance_Dashboard.pdf` | Final export of the dashboards (uploaded by user) |
-| `sales_data.xlsx` or `finance_data.xlsx` | Source dataset used for dashboard (user provided) |
+| `Kishan_Patel_Finance_Industry_Dashboard.pdf` | PDF export of the dashboard |
+| `Kishan_Finance_Dashboard.pdf` | PDF export of the dashboard |
+| `Kishan Patel_DA720_Google Trends.xlsx` | Google Trends data workbook |
 | `README.md` | Project documentation |
 
 ---
@@ -56,14 +55,13 @@ Images referenced from user-provided PDF:
 - **Loan Amount:** ~499.5K  
 - **Credit Score:** ~172.3K  
 - **Interest Rate:** 4.5K  
-(Values visible in top KPI section of PDF dashboards) :contentReference[oaicite:4]{index=4}
 
 ### 📌 **2. Marketing Channel Performance**
 Donut chart showing customer acquisition via:
 - Social Media  
 - Email  
 - Referral  
-(Percentages visible ~37.3%, 31.5%, 31.1%) :contentReference[oaicite:5]{index=5}
+(~37.3%, 31.5%, 31.1%)
 
 ### 📌 **3. Product Type Analysis**
 Bar charts show:
@@ -71,19 +69,16 @@ Bar charts show:
 - Mortgage – 78 records  
 - Credit Card – 71  
 - Insurance – 70  
-(As shown in page analysis) :contentReference[oaicite:6]{index=6}
 
 ### 📌 **4. Google Trends & Loan Amount Over Time**
 Time series analyzing:
 - Search interest changes  
 - Loan application activity  
-(Strong upward correlation visible in page chart) :contentReference[oaicite:7]{index=7} :contentReference[oaicite:8]{index=8}
 
 ### 📌 **5. Credit Score vs Loan Amount Scatterplot**
 Scatterplot reveals:
 - Higher Loan Amount mostly concentrated among mid-range credit scores  
 - Outliers visible in premium loan brackets  
-:contentReference[oaicite:9]{index=9}
 
 ### 📌 **6. Customer Segment Tree Map**
 Segments include:
@@ -92,20 +87,17 @@ Segments include:
 - Retired  
 - All segments  
 Product categories: Loan, Mortgage, Insurance, Credit Card  
-:contentReference[oaicite:10]{index=10}
 
 ### 📌 **7. Repayment Status Table**
 Breakdown:
 - Late: 102  
 - Defaulted: 99  
 - On-time: 99  
-:contentReference[oaicite:11]{index=11}
 
 ### 📌 **8. Branch-wise Interest Rate Analysis**
 Branch Location tables showing:
 - Record Counts  
 - Interest rate differences across product types  
-:contentReference[oaicite:12]{index=12}
 
 ---
 
@@ -133,8 +125,7 @@ From the dashboard visualizations:
 
 ---
 
-## 🔗 Live Dashboard (Add your URL)
-Paste your Looker Studio URL here:
+## 🔗 Live Dashboard
 
 👉 **Live Dashboard:** https://lookerstudio.google.com/s/vuiKkthwQZU
 
